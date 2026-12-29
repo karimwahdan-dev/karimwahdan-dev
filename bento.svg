@@ -1,0 +1,95 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161619" />
+      <stop offset="100%" stop-color="#0b0b0d" />
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .kicker {
+      font-family: 'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace;
+      font-size: 11px;
+      letter-spacing: 2.2px;
+      fill: #71717a;
+    }
+    .heading {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      fill: #ffffff;
+    }
+    .body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      fill: #a1a1aa;
+    }
+    .body-strong {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 600;
+      fill: #e4e4e7;
+    }
+    .pill-text {
+      font-family: 'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace;
+      font-size: 11px;
+      fill: #d4d4d8;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="528" height="258" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2" />
+  <rect x="80" y="1" width="370" height="1.2" fill="url(#topHighlight)" />
+
+  <text x="32" y="38" class="kicker">01 // MINDSET &amp; ORIGIN</text>
+  <text x="32" y="76" class="heading">ARCHITECT IN THE MAKING</text>
+
+  <text x="32" y="114" class="body-strong">1st-Year Computer Science Student</text>
+  <text x="32" y="138" class="body">New Mansoura University — Egypt</text>
+
+  <line x1="32" y1="162" x2="496" y2="162" stroke="#27272a" stroke-width="1" />
+
+  <text x="32" y="192" class="body">Driven by relentless self-learning, mastering CS fundamentals,</text>
+  <text x="32" y="214" class="body">and turning raw concepts into clean, purposeful software.</text>
+
+  <rect x="32" y="228" width="128" height="20" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="0.8" />
+  <text x="96" y="242" text-anchor="middle" class="pill-text">SELF-LEARNER</text>
+
+  <rect x="170" y="228" width="142" height="20" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="0.8" />
+  <text x="241" y="242" text-anchor="middle" class="pill-text">PROBLEM SOLVER</text>
+
+  
+  <rect x="549" y="1" width="650" height="121" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2" />
+  <rect x="650" y="1" width="440" height="1.2" fill="url(#topHighlight)" />
+
+  <text x="580" y="34" class="kicker">02 // ENGINEERING PATH</text>
+  <text x="580" y="66" class="heading">FULL-STACK DEVELOPMENT</text>
+  <text x="580" y="96" class="body">Building strong foundations to design modern, fast, end-to-end web systems.</text>
+
+  <g transform="translate(1118, 36)" stroke="#e4e4e7" stroke-width="1.5" fill="none" opacity="0.85">
+    <polygon points="24,4 46,15 24,26 2,15" />
+    <polyline points="2,24 24,35 46,24" stroke-opacity="0.6" />
+    <polyline points="2,33 24,44 46,33" stroke-opacity="0.35" />
+  </g>
+
+  
+  <rect x="549" y="138" width="650" height="121" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.2" />
+  <rect x="650" y="138" width="440" height="1.2" fill="url(#topHighlight)" />
+
+  <text x="580" y="171" class="kicker">03 // CREATIVE LAB</text>
+  <text x="580" y="203" class="heading">GAME DEV &amp; GODOT ENGINE</text>
+  <text x="580" y="233" class="body">Passionate about games — learning Godot Engine, C# scripting, and core mechanics.</text>
+
+  <g transform="translate(1118, 174)" stroke="#e4e4e7" stroke-width="1.5" fill="none" opacity="0.85">
+    <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" />
+    <polyline points="4,13 24,24 44,13" stroke-opacity="0.65" />
+    <line x1="24" y1="24" x2="24" y2="46" stroke-opacity="0.65" />
+  </g>
+</svg>
