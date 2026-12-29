@@ -7,11 +7,11 @@
 
 <!-- Monochrome Action Bar -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/karim-wahdan-cs/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111113?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/karim-wahdan-cs/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-111113?style=flat-square" alt="LinkedIn" height="24" /></a>
   &nbsp;
-  <a href="mailto:karim.wahdan.cs@gmail.com"><img src="https://img.shields.io/badge/KARIM.WAHDAN.CS%40GMAIL.COM-111113?style=flat-square&logo=gmail&logoColor=white&labelColor=111113" alt="Email" /></a>
+  <a href="mailto:karim.wahdan.cs@gmail.com"><img src="https://img.shields.io/badge/KARIM.WAHDAN.CS%40GMAIL.COM-111113?style=flat-square&logo=gmail&logoColor=white&labelColor=111113" alt="Email" height="24" /></a>
   &nbsp;
-  <img src="./eye.svg" alt="Views Icon" /><img src="https://api.visitorbadge.io/api/visitors?path=karimwahdan-dev&label=VIEWS&labelColor=%23111113&countColor=%2327272a&style=flat-square" alt="Views" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=karimwahdan-dev&label=VIEWS&labelColor=%23111113&countColor=%2327272a&style=flat-square" alt="Views" height="24" />
 </div>
 
 <br/>
