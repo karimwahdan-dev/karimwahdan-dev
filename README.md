@@ -1,6 +1,6 @@
 <!-- Monumental Architectural Banner -->
 <div align="center">
-  <img width="100%" src="./banner.svg" alt="Karim Wahdan" />
+  <img width="100%" src="./banner.svg?v=2" alt="Karim Wahdan" />
 </div>
 
 <br/>
@@ -23,19 +23,10 @@
 
 <br/>
 
-<!-- Core Blueprint -->
-```csharp
-namespace KarimWahdan;
-
-public sealed record DeveloperProfile
-{
-    public string Role       { get; } = "Computer Science Student";
-    public string Campus     { get; } = "New Mansoura University, Egypt";
-    public string Direction  { get; } = "Full-Stack Engineering & Game Development";
-    public string Engine     { get; } = "Learning Godot Engine";
-    public string Philosophy { get; } = "Master the fundamentals. Build in silence. Let the work speak.";
-}
-```
+<!-- Custom Monochrome IDE Blueprint -->
+<div align="center">
+  <img width="100%" src="./profile-code.svg" alt="Developer Profile Code" />
+</div>
 
 <br/>
 
