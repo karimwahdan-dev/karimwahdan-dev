@@ -181,7 +181,6 @@
       <circle cx="945" cy="160" r="5" fill="#ffffff" class="pulse" />
     </g>
 
-    <text x="1152" y="46" text-anchor="end" class="f-micro">NMU // GROUP 21</text>
     <text x="1152" y="285" text-anchor="end" class="f-micro">BUILD.01  //  SELF-TAUGHT</text>
   </g>
 
