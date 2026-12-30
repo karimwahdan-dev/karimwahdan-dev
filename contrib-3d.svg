@@ -32,7 +32,7 @@
 
   <text x="32" y="38" class="kicker">05 // 3D ISOMETRIC CONTRIBUTION SKYLINE</text>
   <text x="1168" y="38" text-anchor="end" class="micro">
-    TOTAL: <tspan class="micro-b">02</tspan>  •  ACTIVE DAYS: <tspan class="micro-b">01</tspan>  •  PEAK: <tspan class="micro-b">02/DAY</tspan>
+    TOTAL: <tspan class="micro-b">21</tspan>  •  ACTIVE DAYS: <tspan class="micro-b">02</tspan>  •  PEAK: <tspan class="micro-b">19/DAY</tspan>
   </text>
 
   <polygon points="78.1,249.2 1006.0,367.9 1006.0,381.9 78.1,263.2" fill="#121215" stroke="#27272a" stroke-width="1"/>
@@ -1637,9 +1637,9 @@
       <polygon points="641.2,299.7 654.6,301.4 643.3,310.4 629.9,308.7" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
     </g>
     <g>
-      <polygon points="1049.1,224.4 1062.5,226.1 1062.5,314.1 1049.1,312.4" fill="#d4d4d8" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
-      <polygon points="1062.5,226.1 1073.8,217.1 1073.8,305.1 1062.5,314.1" fill="#71717a" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
-      <polygon points="1060.4,215.4 1073.8,217.1 1062.5,226.1 1049.1,224.4" fill="#ffffff" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.5"/>
+      <polygon points="1049.1,279.4 1062.5,281.1 1062.5,314.1 1049.1,312.4" fill="#52525b" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
+      <polygon points="1062.5,281.1 1073.8,272.1 1073.8,305.1 1062.5,314.1" fill="#27272a" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
+      <polygon points="1060.4,270.4 1073.8,272.1 1062.5,281.1 1049.1,279.4" fill="#71717a" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.5"/>
     </g>
     <g>
       <polygon points="948.6,309.4 962.0,311.1 962.0,314.6 948.6,312.9" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
@@ -1740,6 +1740,11 @@
       <polygon points="715.9,319.7 729.3,321.4 729.3,324.9 715.9,323.2" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="729.3,321.4 740.6,312.4 740.6,315.9 729.3,324.9" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="727.2,310.7 740.6,312.4 729.3,321.4 715.9,319.7" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+    </g>
+    <g>
+      <polygon points="1034.6,235.9 1048.0,237.6 1048.0,325.6 1034.6,323.9" fill="#d4d4d8" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
+      <polygon points="1048.0,237.6 1059.3,228.6 1059.3,316.6 1048.0,325.6" fill="#71717a" stroke="#09090b" stroke-opacity="0.4" stroke-width="0.5"/>
+      <polygon points="1045.9,226.9 1059.3,228.6 1048.0,237.6 1034.6,235.9" fill="#ffffff" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.5"/>
     </g>
     <g>
       <polygon points="934.1,320.9 947.5,322.6 947.5,326.1 934.1,324.4" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
