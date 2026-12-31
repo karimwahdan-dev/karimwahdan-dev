@@ -1822,6 +1822,11 @@
       <polygon points="813.2,321.7 826.6,323.4 815.3,332.4 801.9,330.7" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
     </g>
     <g>
+      <polygon points="1020.1,331.9 1033.5,333.6 1033.5,337.1 1020.1,335.4" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1033.5,333.6 1044.8,324.6 1044.8,328.1 1033.5,337.1" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1031.4,322.9 1044.8,324.6 1033.5,333.6 1020.1,331.9" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+    </g>
+    <g>
       <polygon points="919.6,332.4 933.0,334.1 933.0,337.6 919.6,335.9" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="933.0,334.1 944.3,325.1 944.3,328.6 933.0,337.6" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="930.9,323.4 944.3,325.1 933.0,334.1 919.6,332.4" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>

@@ -50,7 +50,7 @@
   <text x="292" y="200" class="tile-val">02D</text>
 
   <text x="572" y="38" class="kicker">ACTIVITY SPECTRUM // 30 DAYS</text>
-  <text x="1168" y="38" text-anchor="end" class="micro">STARS: 00  •  SYNC: 2026-12-30</text>
+  <text x="1168" y="38" text-anchor="end" class="micro">STARS: 00  •  SYNC: 2026-12-31</text>
 
   <rect x="572" y="56" width="596" height="158" rx="8" fill="#09090b" stroke="#27272a" stroke-width="1"/>
   <line x1="588" y1="98" x2="1152" y2="98" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" stroke-dasharray="3 5"/>
@@ -113,15 +113,15 @@
     <rect x="1080.8" y="80" width="10" height="112" rx="2" fill="#141417"/>
     <rect x="1080.8" y="188" width="10" height="4" rx="1" fill="#27272a"/>
     <rect x="1099.6" y="80" width="10" height="112" rx="2" fill="#141417"/>
-    <rect x="1099.6" y="188" width="10" height="4" rx="1" fill="#27272a"/>
+      <rect x="1099.6" y="176" width="10" height="16" rx="2" fill="url(#barGrad)"/>
+      <rect x="1099.6" y="176" width="10" height="2.5" rx="1" fill="#ffffff"/>
     <rect x="1118.4" y="80" width="10" height="112" rx="2" fill="#141417"/>
-      <rect x="1118.4" y="176" width="10" height="16" rx="2" fill="url(#barGrad)"/>
-      <rect x="1118.4" y="176" width="10" height="2.5" rx="1" fill="#ffffff"/>
+      <rect x="1118.4" y="80" width="10" height="112" rx="2" fill="url(#barGrad)"/>
+      <rect x="1118.4" y="80" width="10" height="2.5" rx="1" fill="#ffffff"/>
     <rect x="1137.2" y="80" width="10" height="112" rx="2" fill="#141417"/>
-      <rect x="1137.2" y="80" width="10" height="112" rx="2" fill="url(#barGrad)"/>
-      <rect x="1137.2" y="80" width="10" height="2.5" rx="1" fill="#ffffff"/>
+    <rect x="1137.2" y="188" width="10" height="4" rx="1" fill="#27272a"/>
 
-  <text x="592" y="207" class="micro">DEC 01</text>
+  <text x="592" y="207" class="micro">DEC 02</text>
   <text x="870" y="207" text-anchor="middle" class="micro">PEAK: 19 / DAY</text>
   <text x="1148" y="207" text-anchor="end" class="micro">TODAY</text>
 </svg>
