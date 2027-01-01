@@ -1877,6 +1877,11 @@
       <polygon points="899.2,332.7 912.6,334.4 901.3,343.4 887.9,341.7" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
     </g>
     <g>
+      <polygon points="1005.6,343.4 1019.0,345.1 1019.0,348.6 1005.6,346.9" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1019.0,345.1 1030.3,336.1 1030.3,339.6 1019.0,348.6" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1016.9,334.4 1030.3,336.1 1019.0,345.1 1005.6,343.4" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+    </g>
+    <g>
       <polygon points="905.1,343.9 918.5,345.6 918.5,349.1 905.1,347.4" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="918.5,345.6 929.8,336.6 929.8,340.1 918.5,349.1" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="916.4,334.9 929.8,336.6 918.5,345.6 905.1,343.9" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
