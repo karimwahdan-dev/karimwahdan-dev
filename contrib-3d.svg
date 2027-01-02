@@ -1906,6 +1906,11 @@
       <polygon points="987.3,354.4 998.6,345.4 998.6,348.9 987.3,357.9" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
       <polygon points="985.2,343.7 998.6,345.4 987.3,354.4 973.9,352.7" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
     </g>
+    <g>
+      <polygon points="991.1,354.9 1004.5,356.6 1004.5,360.1 991.1,358.4" fill="#131316" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1004.5,356.6 1015.8,347.6 1015.8,351.1 1004.5,360.1" fill="#0d0d10" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+      <polygon points="1002.4,345.9 1015.8,347.6 1004.5,356.6 991.1,354.9" fill="#1a1a1e" stroke="#27272a" stroke-opacity="0.55" stroke-width="0.5"/>
+    </g>
 
   <text x="32" y="408" class="micro">YEARLY TOPOGRAPHY // AUTO-SYNCED</text>
 
